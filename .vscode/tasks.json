@@ -1,0 +1,124 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "cds-deploy-to-hana-CAPDemo2-CAPDemo2-hdiCAPDemo2-db-deployer-ws-c8kjw",
+      "type": "shell",
+      "command": "cds",
+      "args": [
+        "deploy",
+        "--to",
+        "hana:CAPDemo2-hdiCAPDemo2-db-deployer-ws-c8kjw"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/CAPDemo2"
+      },
+      "isBackground": true,
+      "problemMatcher": [
+        "$cap-hdi-bind-handler"
+      ]
+    },
+    {
+      "label": "cds-deploy-to-hana-CAPDemo2-CAPDemo2-db",
+      "type": "shell",
+      "command": "cds",
+      "args": [
+        "deploy",
+        "--to",
+        "hana:CAPDemo2-db"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/CAPDemo2"
+      },
+      "isBackground": true,
+      "problemMatcher": [
+        "$cap-hdi-bind-handler"
+      ]
+    },
+    {
+      "label": "cds-deploy-to-hana-CAPDemo2-CAPDemo2-hd",
+      "type": "shell",
+      "command": "cds",
+      "args": [
+        "deploy",
+        "--to",
+        "hana:CAPDemo2-hd"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/CAPDemo2"
+      },
+      "isBackground": true,
+      "problemMatcher": [
+        "$cap-hdi-bind-handler"
+      ]
+    },
+    {
+      "label": "cds-deploy-to-hana-CAPDemo4-CAPDemo4-hdi",
+      "type": "shell",
+      "command": "cds",
+      "args": [
+        "deploy",
+        "--to",
+        "hana:CAPDemo4-hdi"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/CAPDemo4"
+      },
+      "isBackground": true,
+      "problemMatcher": [
+        "$cap-hdi-bind-handler"
+      ]
+    },
+    {
+      "label": "cds-deploy-to-hana-CAPDemo4-CAPDemo4-hdi2",
+      "type": "shell",
+      "command": "cds",
+      "args": [
+        "deploy",
+        "--to",
+        "hana:CAPDemo4-hdi2"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/CAPDemo4"
+      },
+      "isBackground": true,
+      "problemMatcher": [
+        "$cap-hdi-bind-handler"
+      ]
+    },
+    {
+      "label": "cds-deploy-to-hana-CAPDemo4-CAPDemo4-hdi3",
+      "type": "shell",
+      "command": "cds",
+      "args": [
+        "deploy",
+        "--to",
+        "hana:CAPDemo4-hdi3"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/CAPDemo4"
+      },
+      "isBackground": true,
+      "problemMatcher": [
+        "$cap-hdi-bind-handler"
+      ]
+    },
+    {
+      "label": "cds-deploy-to-hana-CAPDemo5-CAPDemo5-db",
+      "type": "shell",
+      "command": "cds",
+      "args": [
+        "deploy",
+        "--to",
+        "hana:CAPDemo5-db"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/CAPDemo5"
+      },
+      "isBackground": true,
+      "problemMatcher": [
+        "$cap-hdi-bind-handler"
+      ]
+    }
+  ]
+}

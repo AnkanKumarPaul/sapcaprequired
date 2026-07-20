@@ -1,0 +1,34 @@
+node_modules/
+target/
+_out/
+gen/
+
+.cdsrc-private.json
+default-*.json
+*.sqlite
+
+# MTA
+mta_archives/
+*_mta_build_tmp
+*.mtar
+
+# Other
+.DS_Store
+
+# @cap-js/cds-typer
+@cds-models
+
+# auto generated wildcard
+db/.env
+# auto generated wildcard
+.env1
+# auto generated wildcard
+.env3
+# auto generated wildcard
+.env4
+# auto generated wildcard
+.env6
+# auto generated wildcard
+.env7
+# auto generated wildcard
+.env8

@@ -1,0 +1,33 @@
+{
+  "name": "CAPDemo8",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4",
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4",
+    "@sap-cloud-sdk/resilience": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4",
+    "@sap/cds-dk": "^9"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+   "cds": {
+    "requires": {
+      "auth": "dummy",
+      "connectivity": true,
+      "destinations": true,
+      "APIHubSandbox_SRV": {
+        "kind": "odata",
+        "credentials": {
+          "destination": "APIHubSandbox",
+          "path": "/s4hanacloud/sap/opu/odata/sap/API_SALES_ORDER_SRV"
+        }
+      }
+    }
+  }
+}
