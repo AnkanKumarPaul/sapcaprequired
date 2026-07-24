@@ -119,6 +119,23 @@
       "problemMatcher": [
         "$cap-hdi-bind-handler"
       ]
+    },
+    {
+      "label": "cds-deploy-to-hana-CAPDemo4-CAPDemo4-db",
+      "type": "shell",
+      "command": "cds",
+      "args": [
+        "deploy",
+        "--to",
+        "hana:CAPDemo4-db"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/CAPDemo4"
+      },
+      "isBackground": true,
+      "problemMatcher": [
+        "$cap-hdi-bind-handler"
+      ]
     }
   ]
 }

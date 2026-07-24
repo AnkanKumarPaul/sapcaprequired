@@ -44,27 +44,6 @@
       }
     },
     {
-      "name": "Run CAPDemo4-1",
-      "request": "launch",
-      "type": "node",
-      "cwd": "${workspaceFolder}/CAPDemo4",
-      "runtimeExecutable": "cds",
-      "args": [
-        "serve",
-        "--in-memory?"
-      ],
-      "console": "internalConsole",
-      "internalConsoleOptions": "openOnSessionStart",
-      "skipFiles": [
-        "<node_internals>/**"
-      ],
-      "envFile": "${workspaceFolder}/CAPDemo4/.env1",
-      "env": {
-        "NODE_ENV": "development",
-        "run.config": "{\"handlerId\":\"cap_run_config_handler_id\",\"runnableId\":\"{\\\"projectPath\\\":\\\"/home/user/projects/CAPDemo4\\\",\\\"profileName\\\":\\\"development\\\"}\"}"
-      }
-    },
-    {
       "name": "Run CAPDemo5-1",
       "request": "launch",
       "type": "node",
